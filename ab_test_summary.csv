@@ -1,0 +1,2 @@
+control_activation_rate,variant_activation_rate,relative_lift_pct,p_value,significant,churn_rate_30d
+0.2954,0.3546,20.05,0.0,True,0.6904
